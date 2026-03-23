@@ -1,0 +1,117 @@
+    * {
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: rgb(67, 82, 126);
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        font-family: Arial, sans-serif;
+        height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .container1 {
+        background: #f4f4f4;
+        border: 2px solid #0000009b;
+        border-radius: 10px;
+        padding: 20px;
+        margin: 20px 0;
+        box-shadow: 0 4px 8px rgb(11, 98, 100);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 50dvh;
+    }
+
+    .botoes {
+        display: flex;
+    }
+
+    h1 {
+        color: #333;
+        text-align: center;
+    }
+
+    h3 {
+        color: #555;
+        margin: 1em;
+    }
+
+    input {
+        padding: .5em;
+        margin: 1em;
+        font-size: 1em;
+        border: 2px solid #ccc;
+        border-radius: .5em;
+        width: 10em;
+    }
+
+    select {
+        border: 2px solid #ccc;
+        border-radius: .5em;
+        height: 2em;
+        width: 12em;
+    }
+
+    button {
+        padding: 10px 20px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 1em;
+        font-size: 16px;
+    }
+
+    button:hover {
+        background: #0056b3;
+        background: linear-gradient(245deg, #5555FF, #8585FF, #B2B2FF, #6666ca);
+        background-repeat: no-repeat;
+        background-size: 300% 100%;
+        animation: animacaoBackground 3s infinite ease;
+
+    }
+
+    p {
+        margin: 10px 0;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    div.result div {
+        background: #e9ecef;
+        padding: 10px;
+        border-radius: 5px;
+        text-align: center;
+        margin: 0 1em;
+        min-width: 3em;
+    }
+
+    .result {
+        display: flex;
+
+    }
+
+    @keyframes animacaoBackground {
+        0% {
+            background-position: 0 50%;
+        }
+
+        50% {
+            background-position: 100% 0%;
+
+        }
+
+        100% {
+            background-position: 0 50%;
+        }
+    }

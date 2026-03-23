@@ -1,0 +1,56 @@
+<!-- Criado por Marise Miranda | 2017.1 -->
+<!-- Adaptado por Matheus Matos | 2025.1 -->
+
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SPTecher's Machine</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="container1">
+        <h1>SPTecher's Machine</h1>
+
+        <h3>Digite um número e selecione a base do mesmo:</h3>
+
+        <input id="numero" type="text" placeholder="Ex: 42" />
+
+        <select id="option_base">
+          <option selected disabled hidden></option>
+          <option value="Oct">Octal</option>
+          <option value="Dec">Decimal</option>
+          <option value="Hexa">Hexadecimal</option>
+          <option value="Bi">Binario</option>
+        </select>
+
+        <br /><br />
+
+        <div class="botoes">
+          <button onclick="limpar()">Limpar</button>
+          <button onclick="baseSelecionada()">Converter</button>
+        </div>
+
+        <h3>Resultados:</h3>
+        <div class="result">
+          <p>Decimal:</p>
+          <div id="dec"></div>
+
+          <p>Octal:</p>
+          <div id="octal"></div>
+
+          <p>Hexadecimal:</p>
+          <div id="hexadecimal"></div>
+
+          <p>Binário:</p>
+          <div id="binario"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
